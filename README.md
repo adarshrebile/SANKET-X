@@ -10,7 +10,7 @@ SANKET-X is an ESP32-based emergency-communication prototype. Version 1 demonstr
 
 ### Project Overview
 
-![SANKET-X V1.0 Overview](docs/images/sanket-x-v1-overview.png)
+![SANKET-X V1.0 Overview](docs/sanket-x-v1-overview.png)
 
 *Conceptual visualization of the SANKET-X
 Smart Emergency Communication Network.*
