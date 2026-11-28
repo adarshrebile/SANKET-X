@@ -8,6 +8,13 @@ SANKET-X is an ESP32-based emergency-communication prototype. Version 1 demonstr
 
 ## V1 architecture
 
+### Project Overview
+
+![SANKET-X V1.0 Overview](docs/images/sanket-x-v1-overview.png)
+
+*Conceptual visualization of the SANKET-X
+Smart Emergency Communication Network.*
+
 ![SANKET-X V1 architecture](docs/architecture/sanket-x-v1-architecture.svg)
 
 - **Node 1 — SOS Transmitter:** push-button SOS packet; attempts Relay A first and Relay B if the send reports failure; sends a heartbeat every 3 seconds.
