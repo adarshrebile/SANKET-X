@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<title>SANKET-X V1 architecture</title>
+<rect width="1200" height="680" rx="24" fill="#f8fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="32" font-weight="bold" fill="#0f172a">SANKET-X · V1 ARCHITECTURE</text>
+<text x="600" y="88" text-anchor="middle" font-family="Arial" font-size="18" fill="#475569">ESP32 local emergency communication prototype · ESP-NOW</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="45" y="255" width="240" height="145" rx="18" fill="#fff" stroke="#334155" stroke-width="3"/><text x="165" y="300" font-size="26" font-weight="bold" fill="#0f172a">NODE 1</text><text x="165" y="337" font-size="20" fill="#334155">SOS Transmitter</text><text x="165" y="370" font-size="16" fill="#475569">Button · LEDs · Heartbeat</text>
+<rect x="405" y="135" width="250" height="135" rx="18" fill="#fff" stroke="#334155" stroke-width="3"/><text x="530" y="180" font-size="26" font-weight="bold" fill="#0f172a">NODE 2</text><text x="530" y="215" font-size="20" fill="#334155">Relay A · Primary</text><text x="530" y="244" font-size="16" fill="#475569">Forward · Duplicate filter</text>
+<rect x="405" y="420" width="250" height="135" rx="18" fill="#fff" stroke="#334155" stroke-width="3"/><text x="530" y="465" font-size="26" font-weight="bold" fill="#0f172a">NODE 3</text><text x="530" y="500" font-size="20" fill="#334155">Relay B · Alternate</text><text x="530" y="529" font-size="16" fill="#475569">Forward · Heartbeat</text>
+<rect x="865" y="255" width="290" height="145" rx="18" fill="#fff" stroke="#334155" stroke-width="3"/><text x="1010" y="300" font-size="26" font-weight="bold" fill="#0f172a">NODE 4</text><text x="1010" y="337" font-size="20" fill="#334155">Control Centre</text><text x="1010" y="370" font-size="16" fill="#475569">TFT · Buzzer · Local ACK</text>
+</g>
+<g stroke="#475569" stroke-width="4" fill="none" marker-end="url(#arr)"><defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#475569"/></marker></defs><path d="M285 285 C340 285 350 205 405 205"/><path d="M285 365 C340 365 350 485 405 485" stroke-dasharray="10 8"/><path d="M655 205 C750 205 770 285 865 285"/><path d="M655 485 C750 485 770 365 865 365"/></g>
+<g font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="#334155"><rect x="315" y="185" width="82" height="30" rx="10" fill="#e2e8f0"/><text x="356" y="206">ESP-NOW</text><rect x="315" y="455" width="82" height="30" rx="10" fill="#e2e8f0"/><text x="356" y="476">Fallback</text><rect x="730" y="185" width="82" height="30" rx="10" fill="#e2e8f0"/><text x="771" y="206">ESP-NOW</text><rect x="730" y="455" width="82" height="30" rx="10" fill="#e2e8f0"/><text x="771" y="476">ESP-NOW</text></g>
+<rect x="160" y="605" width="880" height="48" rx="12" fill="#fef3c7" stroke="#d97706"/><text x="600" y="635" text-anchor="middle" font-family="Arial" font-size="17" fill="#78350f">V1 scope: ESP-NOW only · LoRa, sensors, app, server and remote ACK are future work</text>
+</svg>
